@@ -16,7 +16,7 @@ Users Document
   followers: [
     {
     type: Schema.Types.ObjectId,
-    ref: "users"
+    ref: "Users"
   }
   ],
   posts: [
