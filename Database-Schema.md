@@ -43,13 +43,8 @@
 ## Post Document
 ```
 {
-  title: {
-     type: String,
-     required: true
-  },
-  description: {
-      type: String,
-      required: true
+  caption: {
+      type: String
   },
   author: {
       type: Schema.Types.ObjectId,
