@@ -13,7 +13,7 @@ Users Document
     type: String,
     required: true
   },
-  followers: [
+  following: [
     {
     type: Schema.Types.ObjectId,
     ref: "Users"
