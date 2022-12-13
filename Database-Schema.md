@@ -1,5 +1,5 @@
+## Users Document
 ```
-Users Document
 {
  username: {
     type: String,
@@ -37,6 +37,52 @@ Users Document
   }
  }, {
    timestamps: true
- })
-}
+ }
+
 ```
+## Post Document
+```
+{
+  title: {
+     type: String,
+     required: true
+  },
+  description: {
+      type: String,
+      required: true
+  },
+  author: {
+      type: Schema.Types.ObjectId,
+      ref: "User"
+  },
+  likes: [ 
+    {
+       type: Schema.Types.ObjectId,
+       ref: "Like"
+    }
+  ],
+  likes: [
+    {
+       type: Schema.Types.ObjectId,
+       ref: "User"
+    }
+  ],
+  comments: [
+    {
+        message: {
+             type: String,
+             required: true
+        },
+        author: {
+             type: Schema.Types.ObjectId,
+             ref: "users"
+         },
+         date: {
+             type: Date,
+             default: Date.now
+         }
+     }
+  ]
+}, {
+  timestamps: true
+}
